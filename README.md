@@ -17,4 +17,4 @@ An operational and supply chain analytics dashboard evaluating delivery reliabil
 - **Key DAX Calculations:** On-Time Delivery %, Delay Root-Cause Share %, `CALCULATE`, `COUNTROWS`, `DIVIDE`
 
 ## Dashboard Preview
-![Supply Chain Dashboard](dashboard_screenshot.png)
+![Supply Chain Dashboard](Screenshot%202026-12-03%20205130.png)
